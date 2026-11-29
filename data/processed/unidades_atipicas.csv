@@ -1,0 +1,20 @@
+unidad,perfil_cluster,total_jefaturas,puestos_distintos,entropia_puestos,proporcion_puesto_principal,distancia_centro,silueta
+Dirección Administración y Gestión de Personal,Medianas con estructura concentrada,20,4,0.982,0.65,1.033,0.421
+Dirección Tecnologías de Información y Comunicaciones,Medianas con estructura concentrada,19,6,1.264,0.579,0.963,0.384
+CENDEISSS,Medianas diversificadas,14,7,1.81,0.286,0.919,0.118
+Dirección Financiero Contable,Medianas con estructura concentrada,18,5,1.165,0.611,0.896,0.454
+Dirección Financiera Administrativa,Pequeñas con diversidad moderada,4,2,0.562,0.75,0.84,0.174
+Área de Salud Siquirres,Medianas diversificadas,10,10,2.303,0.1,0.718,0.068
+Dirección Desarrollo de Servicios de Salud,Medianas con estructura concentrada,5,4,1.332,0.4,0.717,0.066
+Dirección Planificación Institucional,Medianas con estructura concentrada,5,4,1.332,0.4,0.717,0.066
+Hospital Maximiliano Peralta Jiménez,Grandes y altamente diversificadas,32,21,2.807,0.219,0.717,0.314
+Área de Salud Heredia-Cubujuquí,Grandes y altamente diversificadas,12,10,2.21,0.25,0.703,0.054
+Centro Nacional de Control del Dolor y Cuidados Paliativos,Medianas diversificadas,4,4,1.386,0.25,0.695,0.277
+Hospital Fernando Escalante Pradilla,Grandes y altamente diversificadas,28,19,2.639,0.286,0.638,0.325
+Área de Salud Goicoechea 2 Dr. Jiménez Núñez,Grandes y altamente diversificadas,11,11,2.398,0.091,0.626,0.219
+Área de Salud Carmen Montes de Oca,Grandes y altamente diversificadas,11,11,2.398,0.091,0.626,0.219
+Área de Salud Mata Redonda-Hospital Dr. Moreno Cañas,Grandes y altamente diversificadas,11,11,2.398,0.091,0.626,0.219
+Área de Salud Monteverde,Medianas diversificadas,6,5,1.561,0.333,0.541,0.39
+Dirección Regional Chorotega de Sucursales,Medianas con estructura concentrada,5,3,0.95,0.6,0.534,0.127
+Dirección Regional Huetar Atlántica de Sucursales,Medianas con estructura concentrada,5,3,0.95,0.6,0.534,0.127
+Gerencia Médica,Medianas con estructura concentrada,5,3,0.95,0.6,0.534,0.127
