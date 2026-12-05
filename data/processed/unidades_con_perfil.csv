@@ -1,0 +1,285 @@
+codigo_unidad,unidad,perfil_cluster,total_jefaturas,puestos_distintos,entropia_puestos,proporcion_puesto_principal
+2306,Hospital Maximiliano Peralta Jiménez,Grandes y altamente diversificadas,32,21,2.807108059276251,0.21875
+2701,Hospital Fernando Escalante Pradilla,Grandes y altamente diversificadas,28,19,2.639057329615259,0.2857142857142857
+2207,Hospital Carlos Luis Valverde Vega,Grandes y altamente diversificadas,27,17,2.5346204641900085,0.2592592592592592
+2208,Hospital San Vicente de Paul,Grandes y altamente diversificadas,26,22,3.0246955538582485,0.1153846153846153
+2205,Hospital de San Rafael,Grandes y altamente diversificadas,25,18,2.5534545315306527,0.32
+2304,Hospital Nacional Psiquiátrico Manuel Antonio Chapuí y Torres,Grandes y altamente diversificadas,25,22,3.0315905757832304,0.12
+2401,Hospital de San Carlos,Grandes y altamente diversificadas,24,17,2.669467470117522,0.2083333333333333
+2501,Hospital Víctor Manuel Sanabria Martínez,Grandes y altamente diversificadas,24,19,2.831480240067973,0.1666666666666666
+2502,Hospital Enrique Baltodano Briceño,Grandes y altamente diversificadas,24,19,2.867440499124446,0.125
+2601,Hospital Tony Facio Castro,Grandes y altamente diversificadas,24,20,2.889242505114636,0.1666666666666666
+2203,Centro Nacional de Rehabilitación Humberto Araya Rojas,Grandes y altamente diversificadas,23,20,2.894399544430038,0.1739130434782608
+2307,Hospital William Allen Taylor,Grandes y altamente diversificadas,23,20,2.9319232930107058,0.1304347826086956
+2206,Hospital San Francisco de Asís,Grandes y altamente diversificadas,22,20,2.941231686721755,0.1363636363636363
+2503,Hospital de La Anexión,Grandes y altamente diversificadas,22,17,2.689178166518139,0.1818181818181818
+2105,Hospital de Las Mujeres Adolfo Carit Eva,Grandes y altamente diversificadas,20,17,2.7616257121977803,0.15
+2202,Hospital Nacional de Geriatría y Gerontología Raúl Blanco Cervantes,Grandes y altamente diversificadas,20,17,2.7616257121977803,0.15
+2602,Hospital de Guápiles,Grandes y altamente diversificadas,18,16,2.7072697097848133,0.1666666666666666
+2704,Hospital de Ciudad Neily,Grandes y altamente diversificadas,18,17,2.813355404500616,0.1111111111111111
+2705,Hospital de San Vito,Grandes y altamente diversificadas,18,17,2.813355404500616,0.1111111111111111
+2702,Hospital Manuel Mora Valverde,Grandes y altamente diversificadas,17,15,2.6393405872324323,0.1764705882352941
+2315,Área de Salud Desamparados 1 Dr. Marcial Fallas,Grandes y altamente diversificadas,16,15,2.685945324669788,0.125
+2308,Hospital Max Terán Valls,Grandes y altamente diversificadas,15,15,2.7080502011022105,0.0666666666666666
+2217,Área de Salud Coronado,Grandes y altamente diversificadas,14,14,2.6390573296152584,0.0714285714285714
+2305,Hospital Psiquiátrico Roberto Chacón Paut,Grandes y altamente diversificadas,14,12,2.4036404106149494,0.2142857142857142
+2314,Área de Salud Zapote-Catedral Dr. Carlos Durán,Grandes y altamente diversificadas,14,14,2.6390573296152584,0.0714285714285714
+2402,Hospital De Los Chiles,Grandes y altamente diversificadas,13,12,2.458311329683084,0.1538461538461538
+2504,Hospital de Upala,Grandes y altamente diversificadas,13,12,2.458311329683084,0.1538461538461538
+2703,Hospital de Osa Tomás Casas Casajús,Grandes y altamente diversificadas,13,12,2.458311329683084,0.1538461538461538
+2213,Área de Salud Tibás-Uruca-Merced Dr. Clorito Picado,Grandes y altamente diversificadas,12,12,2.484906649788001,0.0833333333333333
+2214,Área de Salud Heredia-Cubujuquí,Grandes y altamente diversificadas,12,10,2.210253577620973,0.25
+2312,Área de Salud Hatillo Dr. Solón Núñez,Grandes y altamente diversificadas,12,12,2.484906649788001,0.0833333333333333
+2555,Área de Salud Cañas,Grandes y altamente diversificadas,12,12,2.484906649788001,0.0833333333333333
+2210,Área de Salud Carmen Montes de Oca,Grandes y altamente diversificadas,11,11,2.3978952727983707,0.0909090909090909
+2211,Área de Salud Goicoechea 2 Dr. Jiménez Núñez,Grandes y altamente diversificadas,11,11,2.3978952727983707,0.0909090909090909
+2311,Área de Salud Mata Redonda-Hospital Dr. Moreno Cañas,Grandes y altamente diversificadas,11,11,2.3978952727983707,0.0909090909090909
+2102,Hospital San Juan de Dios,Hospitales de escala excepcional,62,25,2.222824604855362,0.5
+2103,Hospital Nacional de Niños Carlos Saenz Herrera,Hospitales de escala excepcional,62,24,2.306274749387706,0.4516129032258064
+2104,Hospital México,Hospitales de escala excepcional,62,24,2.271279044947887,0.4677419354838709
+2101,Hospital Rafael Ángel Calderón Guardia,Hospitales de escala excepcional,52,21,2.2562143989339374,0.4423076923076923
+1131,Dirección Administración y Gestión de Personal,Medianas con estructura concentrada,20,4,0.9819416009240194,0.65
+1150,Dirección Tecnologías de Información y Comunicaciones,Medianas con estructura concentrada,19,6,1.2643323767842491,0.5789473684210527
+1121,Dirección Financiero Contable,Medianas con estructura concentrada,18,5,1.1648729119013703,0.6111111111111112
+1128,Dirección Inspección,Medianas con estructura concentrada,16,4,0.98689944883853,0.625
+1111,Auditoria Interna,Medianas con estructura concentrada,14,3,0.8760057656431737,0.5714285714285714
+1161,Dirección Servicios Institucionales,Medianas con estructura concentrada,14,3,0.8304717124362917,0.6428571428571429
+1124,Dirección Cobros,Medianas con estructura concentrada,12,4,0.9830877585747856,0.6666666666666666
+1141,Dirección Aprovisionamiento Bienes Y Servicios,Medianas con estructura concentrada,10,5,1.3592367006650063,0.5
+1129,Dirección Sistema Centralizado Recaudación (Sicere),Medianas con estructura concentrada,9,4,1.1490596969706204,0.5555555555555556
+1117,Dirección Bienestar Laboral,Medianas con estructura concentrada,8,4,1.2130075659799042,0.5
+4402,Dirección Arquitectura e Ingeniería,Medianas con estructura concentrada,8,4,1.0735428464085233,0.625
+9112,Dirección Administración de Pensiones,Medianas con estructura concentrada,8,3,0.9002560512685369,0.625
+1126,Dirección Presupuesto,Medianas con estructura concentrada,7,3,0.9556998911125344,0.5714285714285714
+1184,Plan de Innovación,Medianas con estructura concentrada,7,4,1.2770342594661392,0.4285714285714285
+1201,Dirección Regional Central de Sucursales,Medianas con estructura concentrada,7,3,0.9556998911125344,0.5714285714285714
+1301,Dirección Regional Huetar Norte de Sucursales,Medianas con estructura concentrada,7,4,1.2770342594661392,0.4285714285714285
+3107,Dirección Mantenimiento Institucional,Medianas con estructura concentrada,7,3,1.0042424730540764,0.4285714285714285
+4403,Dirección Administración de Proyectos Especiales,Medianas con estructura concentrada,7,3,1.0042424730540764,0.4285714285714285
+1112,Dirección Técnica Actuarial y Económica,Medianas con estructura concentrada,6,3,0.8675632284814613,0.6666666666666666
+1115,Dirección Comunicación Organizacional,Medianas con estructura concentrada,6,4,1.2424533248940002,0.5
+1144,Área Almacenamiento y Distribución,Medianas con estructura concentrada,6,3,0.8675632284814613,0.6666666666666666
+1171,Dirección Jurídica,Medianas con estructura concentrada,6,4,1.2424533248940002,0.5
+1182,Dirección Fondo Ahorro Y Préstamo (Frap),Medianas con estructura concentrada,6,3,1.0114042647073518,0.5
+1601,Dirección Regional Brunca de Sucursales,Medianas con estructura concentrada,6,3,0.8675632284814613,0.6666666666666666
+1401,Dirección Regional Chorotega de Sucursales,Medianas con estructura concentrada,5,3,0.9502705392332348,0.6
+1501,Dirección Regional Huetar Atlántica de Sucursales,Medianas con estructura concentrada,5,3,0.9502705392332348,0.6
+2901,Gerencia Médica,Medianas con estructura concentrada,5,3,0.9502705392332348,0.6
+2902,Dirección Planificación Institucional,Medianas con estructura concentrada,5,4,1.3321790402101223,0.4
+2904,Dirección Desarrollo de Servicios de Salud,Medianas con estructura concentrada,5,4,1.3321790402101223,0.4
+2931,CENDEISSS,Medianas diversificadas,14,7,1.8095142558492825,0.2857142857142857
+2631,Área de Salud Siquirres,Medianas diversificadas,10,10,2.302585092994045,0.1
+2216,Área de Salud Alajuela Norte Dr. Marcial Rodríguez,Medianas diversificadas,8,8,2.079441541679836,0.125
+2299,Dirección Red Integrada de Prestación de Servicios de Salud Central Norte,Medianas diversificadas,8,8,2.079441541679836,0.125
+2331,Área de Salud Puriscal-Turrubares,Medianas diversificadas,8,8,2.079441541679836,0.125
+2598,Dirección Red Integrada de Prestación de Servicios de Salud Pacífico Central,Medianas diversificadas,8,8,2.079441541679836,0.125
+2231,Área de Salud Santo Domingo,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2232,Área de Salud San Rafael de Heredia,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2233,Área de Salud Belén-Flores,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2235,Área de Salud Naranjo,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2253,Área de Salud Poas,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2256,Área de Salud Orotina-San Mateo,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2273,Área de Salud San Isidro,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2274,Área de Salud Heredia-Virilla,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2276,Área de Salud Alajuela Sur,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2278,Área de Salud Santa Bárbara,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2333,Área de Salud La Unión,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2335,Área de Salud Aserrí,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2336,Área de Salud Alajuelita,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2342,Área de Salud Cartago,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2347,Area de Salud San Sebastián-Paso Ancho,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2348,Área de Salud Turrialba-Jiménez,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2352,Área de Salud Los Santos,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2382,Área de Salud Mora-Palmichal,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2392,Área de Salud El Guarco,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2471,Área de Salud La Fortuna,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2472,Área de Salud Santa Rosa,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2473,Área de Salud Aguas Zarcas,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2475,Área de Salud Pital,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2481,Área de Salud Florencia,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2499,Dirección Red Integrada de Prestación de Servicios de Salud Huetar Norte,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2531,Área de Salud Santa Cruz,Medianas diversificadas,7,6,1.7478680974667578,0.2857142857142857
+2560,Área de Salud Carrillo,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2562,Área de Salud Nandayure,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2586,Área de Salud Chacarita Dr. Francisco Quintana,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2590,Área de Salud Barranca Dr. Roberto Soto,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2632,Área de Salud Limón,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2652,Área de Salud Cariari,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2654,Área de Salud Matina,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2680,Área de Salud Talamanca,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2732,Área de Salud Buenos Aires,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2799,Dirección Red Integrada de Prestación de Servicios de Salud Brunca,Medianas diversificadas,7,7,1.945910149055314,0.1428571428571428
+2212,Área de Salud Goicoechea 1,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2236,Área de Salud Grecia,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2237,Área de Salud San Ramón,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2251,Área de Salud Atenas,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2252,Área de Salud Palmares,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2254,Área de Salud Valverde Vega (AS Sarchí),Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2277,Área de Salud Alajuela Oeste,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2319,Área de Salud Carpio-Leon XIII (ASEMECO),Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2332,Área de Salud Paraíso-Cervantes,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2334,Área de Salud Acosta,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2339,Área de Salud Desamparados 3,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2351,Área de Salud Parrita,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2356,Área de Salud Curridabat 2,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2358,Área de Salud San Juan-San Diego-Concepción 2,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2390,Área de Salud Corralillo,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2395,Área de Salud Oreamuno-Pacayas-Tierra Blanca,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2474,Área de Salud Puerto Viejo- Sarapiquí,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2477,Área de Salud Guatuso,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2483,Área de Salud Ciudad Quesada,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2484,Área de Salud Los Chiles,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2511,Área de Salud San Rafael de Puntarenas,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2534,Área de Salud Liberia,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2535,Área de Salud Nicoya,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2552,Área de Salud Esparza,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2553,Área de Salud Montes de Oro,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2554,Área de Salud Chomes,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2556,Área de Salud Abangares,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2557,Área de Salud Bagaces,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2559,Área de Salud La Cruz,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2563,Área de Salud Hojancha,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2564,Área de Salud Jicaral,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2575,Área de Salud Cóbano,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2579,Área de Salud Peninsular-Paquera,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2580,Área de Salud Monteverde,Medianas diversificadas,6,5,1.5607104090414068,0.3333333333333333
+2592,Área de Salud Garabito,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2594,Área de Salud Quepos,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2634,Área de Salud Guápiles,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2650,Área de Salud Horquetas-Río Frío,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2651,Área de Salud Valle la Estrella,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2655,Área de Salud Guácimo,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2759,Área de Salud Osa,Medianas diversificadas,6,6,1.791759469228055,0.1666666666666666
+2215,Área de Salud Moravia,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2272,Área de Salud Alfaro Ruiz (AS Zarcero),Medianas diversificadas,5,5,1.6094379124341005,0.2
+2281,Área de Salud Alajuela Central,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2399,Dirección Red Integrada de Prestación de Servicios de Salud Central Sur,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2536,Área de Salud Upala,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2558,Área de Salud Tilarán,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2582,Área de Salud Colorado,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2599,Dirección Red Integrada de Prestación de Servicios de Salud Chorotega,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2699,Dirección Red Integrada de Prestación de Servicios de Salud Huetar Atlántica,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2758,Área de Salud Corredores,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2760,Área de Salud Pérez Zeledón,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2761,Área de Salud Golfito,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2762,Área de Salud Coto Brus,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2802,Clínica Oftalmológica,Medianas diversificadas,5,5,1.6094379124341005,0.2
+2801,Centro Nacional de Control del Dolor y Cuidados Paliativos,Medianas diversificadas,4,4,1.3862943611198906,0.25
+1106,Gerencia Logística,Pequeñas con diversidad moderada,4,3,1.039720770839918,0.5
+1114,Dirección Sistemas Administrativos,Pequeñas con diversidad moderada,4,3,1.039720770839918,0.5
+2915,Dirección Proyección de Servicios de Salud,Pequeñas con diversidad moderada,4,3,1.039720770839918,0.5
+2942,Área Farmacoepidemiología,Pequeñas con diversidad moderada,4,3,1.039720770839918,0.5
+9113,Dirección Calificación de la Invalidez,Pequeñas con diversidad moderada,4,3,1.039720770839918,0.5
+9121,Dirección Financiera Administrativa,Pequeñas con diversidad moderada,4,2,0.5623351446188083,0.75
+1103,Gerencia Financiera,Pequeñas con diversidad moderada,3,3,1.0986122886681096,0.3333333333333333
+1104,Gerencia Administrativa,Pequeñas con diversidad moderada,3,3,1.0986122886681096,0.3333333333333333
+1107,Gerencia Infraestructura y Tecnologías,Pequeñas con diversidad moderada,3,3,1.0986122886681096,0.3333333333333333
+1130,Dirección Coberturas Especiales,Pequeñas con diversidad moderada,3,3,1.0986122886681096,0.3333333333333333
+1140,Dirección Técnica de Bienes y Servicios,Pequeñas con diversidad moderada,3,2,0.6365141682948128,0.6666666666666666
+2906,Dirección Red de Servicios de Salud,Pequeñas con diversidad moderada,3,3,1.0986122886681096,0.3333333333333333
+3110,Dirección Equipamiento Institucional,Pequeñas con diversidad moderada,3,2,0.6365141682948128,0.6666666666666666
+4405,Proyecto Expediente Digital Único En Salud (Edus),Pequeñas con diversidad moderada,3,3,1.0986122886681096,0.3333333333333333
+8201,Laboratorio Productos Farmacéuticos,Pequeñas con diversidad moderada,3,3,1.0986122886681096,0.3333333333333333
+9111,Dirección Prestaciones Sociales,Pequeñas con diversidad moderada,3,2,0.6365141682948128,0.6666666666666666
+9125,Dirección Inversiones,Pequeñas con diversidad moderada,3,2,0.6365141682948128,0.6666666666666666
+1101,Junta Directiva,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+2805,Centro Nacional de Imágenes Médicas,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+2908,Dirección Institucional Contraloría Servicios de Salud,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+2941,Laboratorio Normas Y Control de Calidad de Medicamentos,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+2944,Dirección Centros Especializados,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+8101,Dirección Producción Industrial,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+8204,Fábrica de Ropa,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+8208,Lavandería Central,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+8209,Lavandería Alfonzo Zeledón Venegas,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+8210,Taller de Ortesis y Protesis (DPI),Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+9108,Gerencia Pensiones,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+9134,Area Pensiones Régimen No Contributivo,Pequeñas con diversidad moderada,2,2,0.6931471805599453,0.5
+1100,Gerencia General,Unipersonales,1,1,0.0,1.0
+1102,Presidencia Ejecutiva,Unipersonales,1,1,0.0,1.0
+1105,Centro para la Instruccion de Procedimientos Administrativos,Unipersonales,1,1,0.0,1.0
+1118,Dirección Compra de Servicios de Salud,Unipersonales,1,1,0.0,1.0
+1135,Dirección Evaluación Tecnologías,Unipersonales,1,1,0.0,1.0
+1170,Programa Institucional de Emergencias,Unipersonales,1,1,0.0,1.0
+1202,Sucursal Desamparados,Unipersonales,1,1,0.0,1.0
+1203,Sucursal San Ignacio de Acosta,Unipersonales,1,1,0.0,1.0
+1204,Sucursal Guadalupe,Unipersonales,1,1,0.0,1.0
+1205,Sucursal La Unión,Unipersonales,1,1,0.0,1.0
+1206,Sucursal Cartago,Unipersonales,1,1,0.0,1.0
+1207,Sucursal Pacayas,Unipersonales,1,1,0.0,1.0
+1208,Sucursal Paraíso,Unipersonales,1,1,0.0,1.0
+1210,Sucursal Turrialba,Unipersonales,1,1,0.0,1.0
+1211,Sucursal Puriscal,Unipersonales,1,1,0.0,1.0
+1212,Sucursal Heredia,Unipersonales,1,1,0.0,1.0
+1213,Sucursal San Joaquín de Flores,Unipersonales,1,1,0.0,1.0
+1214,Sucursal Santo Domingo,Unipersonales,1,1,0.0,1.0
+1215,Sucursal San Rafael de Heredia,Unipersonales,1,1,0.0,1.0
+1216,Sucursal Santa Elena,Unipersonales,1,1,0.0,1.0
+1217,Sucursal Ciudad Colón,Unipersonales,1,1,0.0,1.0
+1302,Sucursal Alajuela,Unipersonales,1,1,0.0,1.0
+1303,Sucursal Atenas,Unipersonales,1,1,0.0,1.0
+1304,Sucursal Orotina,Unipersonales,1,1,0.0,1.0
+1305,Sucursal Grecia,Unipersonales,1,1,0.0,1.0
+1306,Sucursal San Pedro de Poas,Unipersonales,1,1,0.0,1.0
+1307,Sucursal Naranjo,Unipersonales,1,1,0.0,1.0
+1308,Sucursal Valverde Vega,Unipersonales,1,1,0.0,1.0
+1309,Sucursal Alfaro Ruiz,Unipersonales,1,1,0.0,1.0
+1310,Sucursal Ciudad Quesada,Unipersonales,1,1,0.0,1.0
+1311,Sucursal Los Chiles,Unipersonales,1,1,0.0,1.0
+1312,Sucursal Palmares,Unipersonales,1,1,0.0,1.0
+1313,Sucursal San Ramón,Unipersonales,1,1,0.0,1.0
+1314,Sucursal Jacó,Unipersonales,1,1,0.0,1.0
+1330,Sucursal La Fortuna de San Carlos,Unipersonales,1,1,0.0,1.0
+1403,Sucursal Esparza,Unipersonales,1,1,0.0,1.0
+1404,Sucursal Miramar,Unipersonales,1,1,0.0,1.0
+1406,Sucursal Bagaces,Unipersonales,1,1,0.0,1.0
+1407,Sucursal Cañas,Unipersonales,1,1,0.0,1.0
+1408,Sucursal Liberia,Unipersonales,1,1,0.0,1.0
+1409,Sucursal Tilarán,Unipersonales,1,1,0.0,1.0
+1410,Sucursal Las Juntas de Abangares,Unipersonales,1,1,0.0,1.0
+1411,Sucursal La Cruz,Unipersonales,1,1,0.0,1.0
+1412,Sucursal Filadelfia,Unipersonales,1,1,0.0,1.0
+1413,Sucursal Nicoya,Unipersonales,1,1,0.0,1.0
+1414,Sucursal Jicaral,Unipersonales,1,1,0.0,1.0
+1415,Sucursal Santa Cruz,Unipersonales,1,1,0.0,1.0
+1416,Sucursal Upala,Unipersonales,1,1,0.0,1.0
+1420,Sucursal Cóbano,Unipersonales,1,1,0.0,1.0
+1430,Sucursal Nuevo Arenal,Unipersonales,1,1,0.0,1.0
+1431,Sucursal Hojancha,Unipersonales,1,1,0.0,1.0
+1432,Sucursal Nandayure,Unipersonales,1,1,0.0,1.0
+1433,Sucursal Veintisiete de Abril,Unipersonales,1,1,0.0,1.0
+1502,Sucursal Limón,Unipersonales,1,1,0.0,1.0
+1503,Sucursal La Fortuna de Limón,Unipersonales,1,1,0.0,1.0
+1504,Sucursal Bataan,Unipersonales,1,1,0.0,1.0
+1505,Sucursal Siquirres,Unipersonales,1,1,0.0,1.0
+1506,Sucursal Guápiles,Unipersonales,1,1,0.0,1.0
+1507,Sucursal Río Frío,Unipersonales,1,1,0.0,1.0
+1508,Sucursal Ticabán,Unipersonales,1,1,0.0,1.0
+1509,Sucursal Sixaola,Unipersonales,1,1,0.0,1.0
+1510,Sucursal Puerto Viejo,Unipersonales,1,1,0.0,1.0
+1530,Sucursal Cariari,Unipersonales,1,1,0.0,1.0
+1531,Sucursal Roxana,Unipersonales,1,1,0.0,1.0
+1532,Sucursal Guácimo,Unipersonales,1,1,0.0,1.0
+1533,Sucursal La Perla,Unipersonales,1,1,0.0,1.0
+1534,Sucursal Bribri,Unipersonales,1,1,0.0,1.0
+1535,Sucursal El Carmen de Siquirres,Unipersonales,1,1,0.0,1.0
+1602,Sucursal Pérez Zeledón,Unipersonales,1,1,0.0,1.0
+1603,Sucursal Buenos Aires,Unipersonales,1,1,0.0,1.0
+1605,Sucursal Palmar Norte,Unipersonales,1,1,0.0,1.0
+1606,Sucursal Ciudad Neily,Unipersonales,1,1,0.0,1.0
+1607,Sucursal San Vito de Coto Brus,Unipersonales,1,1,0.0,1.0
+1608,Sucursal San Marcos de Tarrazú,Unipersonales,1,1,0.0,1.0
+1611,Sucursal Parrita,Unipersonales,1,1,0.0,1.0
+1612,Sucursal Quepos,Unipersonales,1,1,0.0,1.0
+1631,Agencia Puerto Jiménez,Unipersonales,1,1,0.0,1.0
+1632,Sucursal Golfito,Unipersonales,1,1,0.0,1.0
+1633,Sucursal La Cuesta,Unipersonales,1,1,0.0,1.0
+2255,Area de Salud La Reforma,Unipersonales,1,1,0.0,1.0
+2804,Laboratorio Pruebas Paternidad Responsable,Unipersonales,1,1,0.0,1.0
+2907,Área Apoyo Operativo,Unipersonales,1,1,0.0,1.0
+2910,Laboratorio Nacional de Citologías,Unipersonales,1,1,0.0,1.0
+2917,Proyecto Fortalecimiento y Atención Integral Cancer,Unipersonales,1,1,0.0,1.0
+3103,Subárea Confección y Reparación de Mobiliario,Unipersonales,1,1,0.0,1.0
+4507,Fideicomiso Inmobiliario CCSS/BCR,Unipersonales,1,1,0.0,1.0
+8202,Laboratorio Soluciones Parenterales,Unipersonales,1,1,0.0,1.0
+8206,Imprenta,Unipersonales,1,1,0.0,1.0
+8301,Banco Nacional de Sangre,Unipersonales,1,1,0.0,1.0

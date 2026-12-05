@@ -1,0 +1,22 @@
+codigo_unidad,unidad,tipo_unidad,perfil_cluster,total_jefaturas,puestos_distintos,entropia_puestos,proporcion_puesto_principal,silueta,distancia_al_centro
+1131,Dirección Administración y Gestión de Personal,Oficinas centrales y regionales,Medianas con estructura concentrada,20,4,0.982,0.65,0.421,1.033
+1150,Dirección Tecnologías de Información y Comunicaciones,Oficinas centrales y regionales,Medianas con estructura concentrada,19,6,1.264,0.579,0.384,0.963
+2931,CENDEISSS,Otros centros y servicios,Medianas diversificadas,14,7,1.81,0.286,0.118,0.919
+1121,Dirección Financiero Contable,Oficinas centrales y regionales,Medianas con estructura concentrada,18,5,1.165,0.611,0.454,0.896
+9121,Dirección Financiera Administrativa,Oficinas centrales y regionales,Pequeñas con diversidad moderada,4,2,0.562,0.75,0.174,0.84
+1128,Dirección Inspección,Oficinas centrales y regionales,Medianas con estructura concentrada,16,4,0.987,0.625,0.519,0.771
+2631,Área de Salud Siquirres,Área de Salud,Medianas diversificadas,10,10,2.303,0.1,0.068,0.718
+2902,Dirección Planificación Institucional,Oficinas centrales y regionales,Medianas con estructura concentrada,5,4,1.332,0.4,0.066,0.717
+2904,Dirección Desarrollo de Servicios de Salud,Oficinas centrales y regionales,Medianas con estructura concentrada,5,4,1.332,0.4,0.066,0.717
+2306,Hospital Maximiliano Peralta Jiménez,Hospital,Grandes y altamente diversificadas,32,21,2.807,0.219,0.314,0.717
+2214,Área de Salud Heredia-Cubujuquí,Área de Salud,Grandes y altamente diversificadas,12,10,2.21,0.25,0.054,0.703
+2801,Centro Nacional de Control del Dolor y Cuidados Paliativos,Otros centros y servicios,Medianas diversificadas,4,4,1.386,0.25,0.277,0.695
+1161,Dirección Servicios Institucionales,Oficinas centrales y regionales,Medianas con estructura concentrada,14,3,0.83,0.643,0.527,0.685
+2701,Hospital Fernando Escalante Pradilla,Hospital,Grandes y altamente diversificadas,28,19,2.639,0.286,0.325,0.638
+1111,Auditoria Interna,Oficinas centrales y regionales,Medianas con estructura concentrada,14,3,0.876,0.571,0.54,0.627
+2210,Área de Salud Carmen Montes de Oca,Área de Salud,Grandes y altamente diversificadas,11,11,2.398,0.091,0.219,0.626
+2211,Área de Salud Goicoechea 2 Dr. Jiménez Núñez,Área de Salud,Grandes y altamente diversificadas,11,11,2.398,0.091,0.219,0.626
+2311,Área de Salud Mata Redonda-Hospital Dr. Moreno Cañas,Área de Salud,Grandes y altamente diversificadas,11,11,2.398,0.091,0.219,0.626
+1501,Dirección Regional Huetar Atlántica de Sucursales,Sucursal / Agencia,Medianas con estructura concentrada,5,3,0.95,0.6,0.127,0.534
+1401,Dirección Regional Chorotega de Sucursales,Sucursal / Agencia,Medianas con estructura concentrada,5,3,0.95,0.6,0.127,0.534
+2901,Gerencia Médica,Oficinas centrales y regionales,Medianas con estructura concentrada,5,3,0.95,0.6,0.127,0.534
